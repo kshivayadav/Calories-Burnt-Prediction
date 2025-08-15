@@ -30,11 +30,11 @@ Three different regression algorithms are implemented and compared:
 ---
 
 ## 📊 Model Performance
-| Model                     | R² Score | MAE    | MSE    |
-|---------------------------|----------|--------|--------|
-| Linear Regression         | 0.96     | 14.2   | 420.5  |
-| Support Vector Regressor  | 0.94     | 16.8   | 520.7  |
-| KNeighbors Regressor      | 0.95     | 15.5   | 480.2  |
+| Model                     | R² Score | MAE    | 
+|---------------------------|----------|--------|
+| Linear Regression         | 0.96     | 8.38   | 
+| Support Vector Regressor  | 0.96     | 8.10   | 
+| KNeighbors Regressor      | 0.98     | 5.05   | 
 
 
 
@@ -45,7 +45,7 @@ Three different regression algorithms are implemented and compared:
 - Scikit-learn
 
 
-📌** Features**
+## 📌 Features
 
 - End-to-end ML pipeline.
 
